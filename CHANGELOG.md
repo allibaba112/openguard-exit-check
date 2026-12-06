@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.1] - 2026-12-06
+### Fixed
+- Wallet address field wraps a full 44-character Solana address at 360px and 390px, so the whole address stays visible.
+
 ## [0.1.0] - 2026-12-06
 ### Added
 - Exit report for any Solana wallet: paper value, realistic exit, sellable today, per-holding grade, exit cost and days to exit.

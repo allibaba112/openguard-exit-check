@@ -4,7 +4,7 @@ import type { HoldingResult } from "../src/risk/exit.ts";
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const form = $<HTMLFormElement>("form");
-const input = $<HTMLInputElement>("address");
+const input = $<HTMLTextAreaElement>("address");
 const status = $("status");
 const result = $("result");
 const sheet = $<HTMLDialogElement>("sheet");
@@ -128,6 +128,13 @@ function renderHow(r: Report) {
   $("how").replaceChildren(ul, note);
 }
 
+input.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") { e.preventDefault(); form.requestSubmit(); }
+});
+input.addEventListener("input", () => {
+  const cleaned = input.value.replace(/\s+/g, "");
+  if (cleaned !== input.value) input.value = cleaned;
+});
 form.addEventListener("submit", (e) => {
   e.preventDefault();
   const a = input.value.trim();
