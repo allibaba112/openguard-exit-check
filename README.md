@@ -4,6 +4,11 @@ Paste any Solana wallet and see which tokens you could really sell today, what d
 
 Read-only. No wallet connection. It never asks for keys. Not an audit, not financial advice.
 
+**Live app:** https://openguard-exit-check.allibaba112.workers.dev  
+**Demo video (1:21, on X):** https://x.com/OpenGuardLabs/status/2129632735983784334
+
+On a phone, the address field wraps so a full 44-character Solana address stays visible.
+
 <p>
 <img src="docs/screens/360-1-home.png" width="180" alt="Home screen at 360px">
 <img src="docs/screens/360-2-result.png" width="180" alt="Exit report totals">
