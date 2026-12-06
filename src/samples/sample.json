@@ -1,0 +1,1535 @@
+{
+ "asOf": "2026-12-06T15:25:27.936Z",
+ "plan": "keyless",
+ "totalMints": 1064,
+ "processedMints": 100,
+ "holdings": [
+  {
+   "mint": "SOL",
+   "symbol": "SOL",
+   "name": "Solana",
+   "raw": "39913287571016",
+   "decimals": 9,
+   "priceUsd": 60.5646433687,
+   "volume24hUsd": 2101028487.46561,
+   "totalReserveUsd": 16055085248.594042,
+   "bestPoolReserveUsd": 1940240719.6297,
+   "topPools": [
+    {
+     "name": "MONERO / SOL",
+     "address": "HWwd82pM8UbLybbBMfCnBKJNikThREAF8nHTh9Jp9g8c",
+     "reserveUsd": 1940240719.6297,
+     "volume24hUsd": 3848612.88133408
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "7SL742PE4VhT3DJx6gSWj1BKYGuAF9iK5UVQj5RzZuMW",
+   "symbol": "SB",
+   "name": "SolaBonk",
+   "raw": "100000000000000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 4.209510933350008,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "CQbXk942c6GPcRwtZ2WMFP5JcQ9NqbXtb8jUewBi7GoT",
+   "symbol": "BAKED",
+   "name": "BAKED",
+   "raw": "958070000",
+   "decimals": 6,
+   "priceUsd": 0.00006071491095,
+   "volume24hUsd": 0.3935612385,
+   "totalReserveUsd": 14366.022824551883,
+   "bestPoolReserveUsd": 26271.2861,
+   "topPools": [
+    {
+     "name": "BAKED / SOL",
+     "address": "AGSfWxZ6sg9rCxPaVGUN1uXjBYWNuK1Jq59vDLRY42BK",
+     "reserveUsd": 26271.2861,
+     "volume24hUsd": 0.3935612385
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "DxtssVdyYe4wWE5f5zEgx2NqtDFbVL3ABGY62WCycHWg",
+   "symbol": "BRETT",
+   "name": "Brett",
+   "raw": "1000000000",
+   "decimals": 9,
+   "priceUsd": 0.00006049380389,
+   "volume24hUsd": 0.498502847,
+   "totalReserveUsd": 17607.253330967975,
+   "bestPoolReserveUsd": 35415.2175,
+   "topPools": [
+    {
+     "name": "BRETT / SOL",
+     "address": "AyjpwPZVkEqN6r4R9MyzkqcdzW1LwsBppuV8Ns55Mqvb",
+     "reserveUsd": 35415.2175,
+     "volume24hUsd": 0.498502847
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "6ZHaDajZnN9tu62eGD1VVGMKqkEix3GaES6fEXMsPdnd",
+   "symbol": "SOLSZN",
+   "name": "Solana Season",
+   "raw": "5336892000000000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 4557.912018960691,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "FabCi6VidfUQr9EmZ4JDyCXTY24jNvAjLmo1wMHEz34N",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "AW3cUrmnGszyCjy7PGjZRzz188BUkb5Lgwj3qJgPXBst",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "117640000000000",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "EGMc4ZTV5jedzDXUpsgXwW8qPRgXzqL4zZRqsN82srho",
+   "symbol": "BABYSOL",
+   "name": "The Official BabySol",
+   "raw": "694434659447715",
+   "decimals": 2,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 15.000051460578003,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "FqhVWgKQSqLVMpneL6HwZPwCK7NtbjF45YYDcNVpump",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "10868683485391",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "9So37icWcKmuMGFPPR36a82Q1E5gZJ6HFSz7Eynfpump",
+   "symbol": "EFR",
+   "name": "End Federal Reserve",
+   "raw": "36000000",
+   "decimals": 6,
+   "priceUsd": 0.00000471427954,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 3760.039241165199,
+   "bestPoolReserveUsd": 6698.5609,
+   "topPools": [
+    {
+     "name": "EFR / SOL",
+     "address": "FCW2hPrBKGEoiE6srJtHQjEQ6j6tfTRZSvAmRX4dSbPv",
+     "reserveUsd": 6698.5609,
+     "volume24hUsd": 0
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "Pj59YPREB7ThFoSPbok63adsftRmdVwLWZaAkCYY9cv",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX",
+   "symbol": "NATIX",
+   "name": "NATIX Network",
+   "raw": "6000000000",
+   "decimals": 6,
+   "priceUsd": 0.0001210019371,
+   "volume24hUsd": 25043.1198156811,
+   "totalReserveUsd": 127313.20190150735,
+   "bestPoolReserveUsd": 188803.7366,
+   "topPools": [
+    {
+     "name": "NATIX / USDC",
+     "address": "EE1i59YUAELZj4qe8sHgsYd7wYuwe2YRoJMmkCjJEiGt",
+     "reserveUsd": 188803.7366,
+     "volume24hUsd": 16367.6193124427
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "Eq3BtJ5k6oznWuEqvmLt7F494WVYLquSsyppT36e8GtM",
+   "symbol": "IONX",
+   "name": "Ionix Chain",
+   "raw": "19555555000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 292.78492219806674,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "9ZDyXibGwAahg8wibDaPvYSckFVr4AMKU7r1d56xyfc8",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "102000000000000000",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "7csSqg6RK4FFXhrqxojUS4AK6TiPiRK6geyKFEVy9yWH",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "34170",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "BREv3heZPCx87weFgJV2QoPFzuWszponiWXPBe5qEqc9",
+   "symbol": "MUTM",
+   "name": "Mutuum Finance",
+   "raw": "5000000000000000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 24.923125545270292,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "HopjsxWpCRcQQuoQ5X3dipWVZar1eGnGEy1TdZY4pump",
+   "symbol": "RICH",
+   "name": "GET RICH QUICK",
+   "raw": "19336000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 1731.2430231351852,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "ALeEvfgjYB6XfpR7M7CRj3AhDqHJ1RrWBcdbJ9ZTadxv",
+   "symbol": "Dego",
+   "name": "DegoCoin",
+   "raw": "1001692471045",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 0.04525453628339876,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "A1EDmvz4e89Mco9DNAgXeg77RZTTkbu6W3h5g9y1Q33k",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "5000000",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "7dHbWXmci3dT8UFYWYZweBLXgycu7Y3iL6trKn1Y7ARj",
+   "symbol": "stSOL",
+   "name": "Lido Staked SOL",
+   "raw": "32588365088",
+   "decimals": 9,
+   "priceUsd": 68.8063942591,
+   "volume24hUsd": 66998.525664473,
+   "totalReserveUsd": 267825.5008915321,
+   "bestPoolReserveUsd": 262546.0139,
+   "topPools": [
+    {
+     "name": "stSOL / USDC",
+     "address": "6a1CsrpeZubDjEJE9s1CMVheB6HWM5d7m1cj2jkhyXhj",
+     "reserveUsd": 262546.0139,
+     "volume24hUsd": 41628.6342406917
+    }
+   ],
+   "quoteOutRaw": "2241089216"
+  },
+  {
+   "mint": "8fydACnYBy1kyFcYmNQUfgFVA8amCxCuTwTDrf5SHuRr",
+   "symbol": "TRUMP",
+   "name": "OFFICIAL TRUMP.",
+   "raw": "3000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 0.0790305027320698,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "DUSTawucrTsGU8hcqRdHDCbuYhCPADMLM2VcCb8VnFnQ",
+   "symbol": "DUST",
+   "name": "DUST Protocol",
+   "raw": "4198540710",
+   "decimals": 9,
+   "priceUsd": 0.005908657143,
+   "volume24hUsd": 210.4519147837,
+   "totalReserveUsd": 21097.54554107486,
+   "bestPoolReserveUsd": 3925.1014,
+   "topPools": [
+    {
+     "name": "DUST / USDC",
+     "address": "DySLzKey6Aqwaydi3QgpauewUtKjURaAza4rJZxkznHN",
+     "reserveUsd": 3925.1014,
+     "volume24hUsd": 118.3731741817
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "FRrkszxY3KCZ2n1hChMEFdxGwVm5rZv4WF4MCaSniNWe",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "BjBrr9HYYpLoMbRsgtyCxiNP1dsBJExsAq1XrQ8cPoK4",
+   "symbol": "HINU",
+   "name": "Husky Inu",
+   "raw": "600000006000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 11.882634616962878,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "FNwboWtLX8vj4qb22ZmL7YaeCf4e7KpqvpxT6qxiZHEo",
+   "symbol": "NAKMAK",
+   "name": "NackteMark",
+   "raw": "1297760000000",
+   "decimals": 9,
+   "priceUsd": 0.106695327,
+   "volume24hUsd": 979.677161507,
+   "totalReserveUsd": 16967.311290782483,
+   "bestPoolReserveUsd": 34014.3573,
+   "topPools": [
+    {
+     "name": "NAKMAK / SOL",
+     "address": "88XGa38CzeTzWHpHYs98SZHiiQG2sj5S6aLUbRFDy8DJ",
+     "reserveUsd": 34014.3573,
+     "volume24hUsd": 979.677161507
+    }
+   ],
+   "quoteOutRaw": "137925209"
+  },
+  {
+   "mint": "3jF7ioXGrbDAmmqWnudt177fFnjafX9rguEVVEEuBT4u",
+   "symbol": "DOGE",
+   "name": "Dogecoin",
+   "raw": "20000000000000",
+   "decimals": 6,
+   "priceUsd": 0.000001749376392,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 1105.4447444553703,
+   "bestPoolReserveUsd": 1725.0796,
+   "topPools": [
+    {
+     "name": "DOGE / SOL",
+     "address": "7oS4RPtN6Kh8V9j9fBZQTySVdkFs2BLwGKo7rX87FK3D",
+     "reserveUsd": 1725.0796,
+     "volume24hUsd": 0
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "5HsZR8eG7QpQcN8Mnp8oFdENRkJMP9ZkcKhPSCKTJSWh",
+   "symbol": "MRC",
+   "name": "Moon Roll Coin",
+   "raw": "500000000000",
+   "decimals": 9,
+   "priceUsd": 0.0006415527697,
+   "volume24hUsd": 1974.9848114697,
+   "totalReserveUsd": 34935.26944913414,
+   "bestPoolReserveUsd": 54956.7829,
+   "topPools": [
+    {
+     "name": "MRC / SOL",
+     "address": "CatNDwTaFZHGjryUGDnHUChZ3mtJBezPN5e6AZw3k8XF",
+     "reserveUsd": 54956.7829,
+     "volume24hUsd": 1817.4272835764
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "Exj7rr4w8DxS2ZknPZCs4vf11ZMAvzd6gvPJANSkpump",
+   "symbol": "ELON",
+   "name": "ELON",
+   "raw": "2500000000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 1178.2171678492446,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "5eP5qzPJmgj85zjJPA3JBHyHGMYmX8vqfoDzFmJew5qd",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "40000000000000",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "UHaVCzi4ZsGrzHhAFbokkXfaugfYbkdVME8XYaR7eKu",
+   "symbol": "baos",
+   "name": "BaoBaoSol",
+   "raw": "500000000",
+   "decimals": 6,
+   "priceUsd": 0.00003851155115,
+   "volume24hUsd": 112.4815637882,
+   "totalReserveUsd": 16247.959163305091,
+   "bestPoolReserveUsd": 20793.9289,
+   "topPools": [
+    {
+     "name": "baos / SOL",
+     "address": "J2Ms2iGyap4ePrkuEx2rnn4FtaRVjwqKkC2gKHX1frAV",
+     "reserveUsd": 20793.9289,
+     "volume24hUsd": 112.4815637882
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "GFfi64sen7LwqrDf5f2abpYhnWPAkAYHcqKuXXeMpump",
+   "symbol": "pumpit",
+   "name": "He sold?",
+   "raw": "219421000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 1614.5120634422933,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "B6h248NJkAcBAkaCnji889a26tCiGXGN8cxhEJ4dX391",
+   "symbol": "$WATER",
+   "name": "WATER",
+   "raw": "3440628688150",
+   "decimals": 6,
+   "priceUsd": 0.000002714643445,
+   "volume24hUsd": 17.3438913256,
+   "totalReserveUsd": 131568.84763286583,
+   "bestPoolReserveUsd": 259187.0069,
+   "topPools": [
+    {
+     "name": "$WATER / SOL",
+     "address": "2c9F3UnMBxftqeSmsSCBw5yXjwD9hXFsMLXti9mqTwpr",
+     "reserveUsd": 259187.0069,
+     "volume24hUsd": 17.3438913256
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "5Qy87KxTE4J3EX5fSVpzvG6fmeAWYTKH4E3CuJiR9p7a",
+   "symbol": "LABUBU",
+   "name": "LABUBU",
+   "raw": "3621306771498000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 5915.43645351132,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "AT79ReYU9XtHUTF5vM6Q4oa9K8w7918Fp5SU7G1MDMQY",
+   "symbol": "SPDR",
+   "name": "SpiderSwap",
+   "raw": "1000000000",
+   "decimals": 9,
+   "priceUsd": 0.001887072191,
+   "volume24hUsd": 3234.5921737242,
+   "totalReserveUsd": 97473.24785507978,
+   "bestPoolReserveUsd": 155212.4992,
+   "topPools": [
+    {
+     "name": "SPDR / SOL",
+     "address": "CyLBEHfCYK1jVsTe8kdE3Pw3VSgF3U47UHBzt1znT5jT",
+     "reserveUsd": 155212.4992,
+     "volume24hUsd": 680.0051744571
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "5MAYDfq5yxtudAhtfyuMBuHZjgAbaS9tbEyEQYAhDS5y",
+   "symbol": "ACS",
+   "name": "Access Protocol",
+   "raw": "307972866480481",
+   "decimals": 6,
+   "priceUsd": 0.0001089649146,
+   "volume24hUsd": 3965.657179787,
+   "totalReserveUsd": 3521.991666097524,
+   "bestPoolReserveUsd": 1828.0408,
+   "topPools": [
+    {
+     "name": "ACS / SOL",
+     "address": "Go1hKVCy6mJA5usvHNV74KjkexXG2AUporDMeda5icmb",
+     "reserveUsd": 1828.0408,
+     "volume24hUsd": 3796.017031717
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "ohCCzbBoC831o42QWSHtjF6jcnxzENjBeiwu9rMtZpU",
+   "symbol": "TRUMP　",
+   "name": "OFFlClAL TRUMP",
+   "raw": "323206300000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 0.07472190407712236,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "BftUiGB2iDkNDa8AKdhtLuJHHXiUfqLvTNmiXaSopump",
+   "symbol": "ELON",
+   "name": "Official Elon Coin",
+   "raw": "4114126",
+   "decimals": 6,
+   "priceUsd": 0.0001661851337,
+   "volume24hUsd": 42.4298719516,
+   "totalReserveUsd": 52262.53618725661,
+   "bestPoolReserveUsd": 85157.434,
+   "topPools": [
+    {
+     "name": "ELON / SOL",
+     "address": "5c4znipkjwGe9PFJay3EswDr3kxAmg2FX1CJsggybEjh",
+     "reserveUsd": 85157.434,
+     "volume24hUsd": 42.4298719516
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "FE4nDShqxAaQ6dcqcHNMgoECmg6GqaegWpfVZeeZa1yH",
+   "symbol": "ASAP",
+   "name": "Astronauts Ape",
+   "raw": "1000000000000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 0.095762,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "FJsU8cSyKUgHwJgoB2LpuB9G3m7V47wfNwESndyWpump",
+   "symbol": "DEV",
+   "name": "The Honest Dev",
+   "raw": "20000000000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 3791.131426252775,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "7HiUUTPkWCe4VbEaenPvmxS22bmviUK1qmfNzNwnkfSd",
+   "symbol": "CoinDege",
+   "name": "DegeCoin",
+   "raw": "2400600000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 4.8399398487618095,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "GWcddDWDi5WGyke5cEq1VQ42gpFcZgx9JFBcCo8oCTh1",
+   "symbol": "JEET",
+   "name": "JEETONSOLONA",
+   "raw": "3500000000000000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 164.6063597019949,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "7JhmUcZrrfhyt5nTSu3AfsrUq2L9992a7AhwdSDxdoL2",
+   "symbol": "HMTR",
+   "name": "HampterFi",
+   "raw": "420",
+   "decimals": 0,
+   "priceUsd": 8.155743164e-10,
+   "volume24hUsd": 5.519519343,
+   "totalReserveUsd": 3734.9578950237938,
+   "bestPoolReserveUsd": 98.8619,
+   "topPools": [
+    {
+     "name": "HMTR / USDC",
+     "address": "HF7E2b13dV1GW9G5Me1AZh11WYceai5F9RCTkozryrh3",
+     "reserveUsd": 98.8619,
+     "volume24hUsd": 1.7410511353
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "6NspJqVFceCiU5D1YgVq7waYoC394Vhqxwg7cSJdFtVE",
+   "symbol": "FROG",
+   "name": "Frogonsol",
+   "raw": "367049480000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 467860.44770823297,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "maru4DtHRrPytGBgRk81qBLby8f72t23u4Xi3EgPPgJ",
+   "symbol": "MARU",
+   "name": "MARU",
+   "raw": "77777000000",
+   "decimals": 6,
+   "priceUsd": 3.482366958e-7,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 25190.82161001125,
+   "bestPoolReserveUsd": 52110.0453,
+   "topPools": [
+    {
+     "name": "MARU / SOL",
+     "address": "HkVu7MiG6SddqPui6JWV1tCRWjxSoDjnnrW4Rbo1CbxH",
+     "reserveUsd": 52110.0453,
+     "volume24hUsd": 0
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "JE9PE5N1CaeCUYYcRsiuiAv3DwEMJBHiVsTkLA3PiUyo",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "SAcHiYijzFQxerTHDzEtQadyQ1E1VdxZZxfUqznC96f",
+   "symbol": "SACHI",
+   "name": "SACHI",
+   "raw": "12552212655",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 11480.882609614724,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "EATGZHJViJsk7nEKkrdJicwNbfpkJfAtmrEmrjXR8NBj",
+   "symbol": "POPDOG",
+   "name": "PopDog",
+   "raw": "4000000",
+   "decimals": 6,
+   "priceUsd": 0.0002387224242,
+   "volume24hUsd": 386.2331128538,
+   "totalReserveUsd": 21560.356324636134,
+   "bestPoolReserveUsd": 39841.6675,
+   "topPools": [
+    {
+     "name": "POPDOG / SOL",
+     "address": "FmLmM2C3svyMmRwzTmnEjGnA5cD4YBLuPoQPixqZJG15",
+     "reserveUsd": 39841.6675,
+     "volume24hUsd": 381.8482227532
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "6AHfXRLg9A2JHnANMz6Ycb5FC1HiNCA5CW4Hd2gMR9x6",
+   "symbol": "UFC",
+   "name": "Unicorn Fart Cash",
+   "raw": "25000000000000000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 27.67459542031637,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "DXErt4Ko2tPJi9b4eKcQXwj3SHJnaegBjcjUztFJNpw",
+   "symbol": "SOLCOQ",
+   "name": "Black Coq",
+   "raw": "555555000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 0.0000020937399999999973,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "2J7SjuLGPtrtAF476jQRJgwhgfub2mjowbbiiyukm1A2",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "5PwYpEUWg6zh7uTdxycwSkq7HbD8g6q4Pn9Gys4ZQXfb",
+   "symbol": "LORD",
+   "name": "Lord of the Rings",
+   "raw": "169730400000",
+   "decimals": 5,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 40.39989209448658,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "SLNDpmoWTVADgEdndyvWzroNL7zSi1dF9PC3xHGtPwp",
+   "symbol": "SLND",
+   "name": "Solend",
+   "raw": "3304700526",
+   "decimals": 6,
+   "priceUsd": 0.1562344887,
+   "volume24hUsd": 71.89391445757,
+   "totalReserveUsd": 64271.26332518703,
+   "bestPoolReserveUsd": 3786.8932,
+   "topPools": [
+    {
+     "name": "SLND / USDC",
+     "address": "GhosXH9yZPxqSyTHqJtXQt6w65YfiGjKXcEXciX1P3z8",
+     "reserveUsd": 3786.8932,
+     "volume24hUsd": 26.2071502872
+    }
+   ],
+   "quoteOutRaw": "404230986"
+  },
+  {
+   "mint": "Cjb4cuX4trGU9qTXR825PFj24xEMv9ewj1ps9QFtpump",
+   "symbol": "pumpscam",
+   "name": "pumpfunscam",
+   "raw": "1000000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 2914.1257290334984,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "ExaYB85guSL9brr3gWHu452sTG8YmAATV9o8tSkn2Z7P",
+   "symbol": "CoingCat",
+   "name": "CoingCat",
+   "raw": "4000000000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 0.6118528184200005,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "4gWDfyqELKDoVv1xv3NczHEpMgWDg5kDXZMHmvsypump",
+   "symbol": "Curly",
+   "name": "Curly",
+   "raw": "10000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 3170.49137724906,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "8pz6MUmYChN6BLuJTXscMuryBv2e86yoQzcMmzNzcuxi",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "100000000",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "DcwF8hLZLm28NtNGuoHtdWEMucqgeUEHJa3oJbuYhqVu",
+   "symbol": "💰",
+   "name": "Money Bag",
+   "raw": "2888332091996475",
+   "decimals": 1,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 0.921279045995271,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "DF5Kf9we1ZpQ7dR53ZgTrVV24zmNr8yYqtFULVGPFxFc",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "7MsJCvDi5t5U3Ya2UAs5bR75VJyVMr2FKdzGmeg2rise",
+   "symbol": "NEVERZERO",
+   "name": "NeverZero",
+   "raw": "20000000",
+   "decimals": 9,
+   "priceUsd": 0.3013687197,
+   "volume24hUsd": 160.1947374668,
+   "totalReserveUsd": 1312.6081581483568,
+   "bestPoolReserveUsd": 1385.2067,
+   "topPools": [
+    {
+     "name": "NEVERZERO / SOL",
+     "address": "CRrWmxTNmY7n5usZbHpf8AsAa4nhdR5YvqKsembxG2qM",
+     "reserveUsd": 1385.2067,
+     "volume24hUsd": 160.1947374668
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "BuxGr8kmpxiTyZormSLEzNxjDX59wTuX6Uj5aDzWm5mf",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "53000000000",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "CxZbhRvKjzkhoPYWo12mBb9c6ZdL56Kpjb9ajP1Q88Sg",
+   "symbol": "GOON",
+   "name": "DRAGOON",
+   "raw": "1000000000000000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 1536.1938800198707,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "BGyjasmSzYM9hHiZ1LBU4EJ7KCtRjMSpbN4zTru3W5vf",
+   "symbol": "ORBT",
+   "name": "Orbitt Token",
+   "raw": "1100000000",
+   "decimals": 9,
+   "priceUsd": 0.0002923069728,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 4412.706343689243,
+   "bestPoolReserveUsd": 5003.9927,
+   "topPools": [
+    {
+     "name": "ORBT / SOL",
+     "address": "2UfT57k2oE13nbRxfQgAPrpygu287wvC2a8YDPs3JJU5",
+     "reserveUsd": 5003.9927,
+     "volume24hUsd": 0
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "symbol": "$WIF",
+   "name": "dogwifhat",
+   "raw": "1410560088701",
+   "decimals": 6,
+   "priceUsd": 0.1283733223,
+   "volume24hUsd": 743436.131794541,
+   "totalReserveUsd": 2477455.1290178024,
+   "bestPoolReserveUsd": 3566806.9885,
+   "topPools": [
+    {
+     "name": "$WIF / SOL",
+     "address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+     "reserveUsd": 3566806.9885,
+     "volume24hUsd": 597504.860032233
+    }
+   ],
+   "quoteOutRaw": "164564016505"
+  },
+  {
+   "mint": "AbktLHcNzEoZc9qfVgNaQhJbqDTEmLwsARY7JcTndsPg",
+   "symbol": "MS2",
+   "name": "Station This",
+   "raw": "1000000000",
+   "decimals": 6,
+   "priceUsd": 0.00001339585155,
+   "volume24hUsd": 117.3386715982,
+   "totalReserveUsd": 21439.446598051774,
+   "bestPoolReserveUsd": 10835.5792,
+   "topPools": [
+    {
+     "name": "MS2 / SOL",
+     "address": "3gwq3YqeBqgtSu1b3pAwdEsWc4jiLT8VpMEbBNY5cqkp",
+     "reserveUsd": 10835.5792,
+     "volume24hUsd": 117.3386715982
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "A1C9Shy732BThWvHAN936f33N7Wm1HbFvxb2zDSoBx8F",
+   "symbol": "PKR2",
+   "name": "PKR2",
+   "raw": "1642000000",
+   "decimals": 9,
+   "priceUsd": 0.004560490079,
+   "volume24hUsd": 1.7713521715,
+   "totalReserveUsd": 147.00550826960017,
+   "bestPoolReserveUsd": 65.0366,
+   "topPools": [
+    {
+     "name": "PKR2 / SOL",
+     "address": "3F7ZezqpCke3BYrwnYRhtFj89GZkbLqf71WZZxKFLyK1",
+     "reserveUsd": 65.0366,
+     "volume24hUsd": 0.7605396431
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+   "symbol": "mSOL",
+   "name": "Marinade staked SOL (mSOL)",
+   "raw": "1254145408828",
+   "decimals": 9,
+   "priceUsd": 87.5812130287,
+   "volume24hUsd": 1615748.62855604,
+   "totalReserveUsd": 2055076.1659714908,
+   "bestPoolReserveUsd": 481185.2647,
+   "topPools": [
+    {
+     "name": "mSOL / SOL 0.01%",
+     "address": "8EzbUfvcRT1Q6RL462ekGkgqbxsPmwC5FMLQZhSPMjJ3",
+     "reserveUsd": 481185.2647,
+     "volume24hUsd": 681321.875378613
+    }
+   ],
+   "quoteOutRaw": "109657076250"
+  },
+  {
+   "mint": "5qNrCUQZMCFdmomDi9Qfg7pBEmuTXozd24vNB9b1Pss",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "8FyD1sHDbuQkNCJwWVUWExfF8E5oLTBTcoaRdGzgA1RZ",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "CTkrPDLV9A9zrCijiTuuSK45Mcms6EwurAuDUw9qFXk",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "PENGEKyPYXYDnbXGKcjXaSfMsovhcrtPT8S7127tKcg",
+   "symbol": "PENGU",
+   "name": "Penguiana",
+   "raw": "13600000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 4727.969505451406,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "678oGX9JCP86hiiFeetfhNM8sLEyHfEQSZzytqdFyQQj",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "SHDWyBxihqiCj6YekG2GUr7wqKLeLAMK1gHZck9pL6y",
+   "symbol": "SHDW",
+   "name": "Shadow Token",
+   "raw": "9426325881601",
+   "decimals": 9,
+   "priceUsd": 0.007092156985,
+   "volume24hUsd": 60352.6529520722,
+   "totalReserveUsd": 524117.7847248993,
+   "bestPoolReserveUsd": 356441.143,
+   "topPools": [
+    {
+     "name": "SHDW / USDC",
+     "address": "25bQ6UzZpgFgnU7MqZdqM9Axi6oJunytRL2LgXruDWZB",
+     "reserveUsd": 356441.143,
+     "volume24hUsd": 47865.5472407494
+    }
+   ],
+   "quoteOutRaw": "66368371"
+  },
+  {
+   "mint": "JAtV6858pjrVfTLTHK5CSpzA7Woi5eN7eA6wd5ibJzxS",
+   "symbol": "PIGGY",
+   "name": "Piggy Bank",
+   "raw": "12015590000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 27488.79680108293,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "EjLUasLdTX9krAiG9ocgv1NEuyT7ey9WdfuRMcrepump",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "9999000000",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "Bp2tJBZckLjmnSuXCucrAVn175tknfPZUXTxJWnDsJ3G",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "2251129182",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "EUHWpXCdBHeou2pYNMWeL2iYVbsDdrAzFW5iNobVWniP",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "2NJiEJceNSE5VJ2NLeRpWpCkvHXj2Z82TDoHREYtMrWw",
+   "symbol": "SCRYPTO",
+   "name": "SCRYPTO",
+   "raw": "100000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 10836.888244224137,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "BuwyH6Xm57md8aSLKCMYE7ah96CeTjXEyVRdfN1j8jXH",
+   "symbol": "SLOTH",
+   "name": "SlothClaim.Com",
+   "raw": "5788312912000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 32.1359097996037,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "6evCFo7EpMBKP7sfpimwVe7PUDp8Mi2yd7ZsPPtgpump",
+   "symbol": "Kessler",
+   "name": "Kessler",
+   "raw": "497938329086",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 1811.2909742269076,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "Egb7q917eYSethFrAspN3t58UJ77dgeVpRDzPgxDj7ws",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "mb1eu7TzEc71KxDpsmsKoucSSuuoGLv1drys1oP2jh6",
+   "symbol": "MOBILE",
+   "name": "Helium Mobile",
+   "raw": "368450265729931",
+   "decimals": 6,
+   "priceUsd": 0.00003249582294,
+   "volume24hUsd": 3106.89604372785,
+   "totalReserveUsd": 117629.16962604673,
+   "bestPoolReserveUsd": 7408.6454,
+   "topPools": [
+    {
+     "name": "HNT / MOBILE",
+     "address": "45zpzzpZquaVv4BAdXfzNbuba7DAXV32d1sTrUh5wcnW",
+     "reserveUsd": 7408.6454,
+     "volume24hUsd": 1995.6394579648
+    }
+   ],
+   "quoteOutRaw": "8706163318"
+  },
+  {
+   "mint": "C93kHK1w6KY4PWaQiVmpCzKfErix15i2MXUWE2fLe9Qg",
+   "symbol": "TKX",
+   "name": "Tokenize Emblem (Wormhole)",
+   "raw": "100000",
+   "decimals": 8,
+   "priceUsd": 0.005095412179,
+   "volume24hUsd": 4.2256294838,
+   "totalReserveUsd": 245.48844952539093,
+   "bestPoolReserveUsd": 435.3864,
+   "topPools": [
+    {
+     "name": "TKX / USDT",
+     "address": "GjAEnqSMxGc1bJYkKG7zXQtzzbFwR17SVi3B6HQseDox",
+     "reserveUsd": 435.3864,
+     "volume24hUsd": 2.098811504
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "6ESxCSVAAuU3XYFtcqhXretDFPvtiMmEUDbLkA79nqbw",
+   "symbol": "LIFI",
+   "name": "LIFI",
+   "raw": "47065258000000000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 0.6394732786393552,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "8RTubD83WU6v7oJohedm9m2hKc5vjSWE3VqbCywpabir",
+   "symbol": "Babybonk",
+   "name": "Baby Bonk",
+   "raw": "32000000000000000",
+   "decimals": 2,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 0.31330915766439266,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "EDkkx5f6zzEDXw6NW6iCZirTEit1VGEjB1C46KNxQ5z6",
+   "symbol": "IKEA",
+   "name": "Ikea Meatballs",
+   "raw": "14000000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 7233.980677967636,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "Cu2iuHD3vaiStixgEECDHvA2FaETtJzzt4jK3YmyNpBj",
+   "symbol": "TOPY",
+   "name": "TOPY Coin",
+   "raw": "2000001000000000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 0,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "4jvTh4E87au2Qi2Qc1EMxoRTsVyyuRZ1WvDTnmjNpump",
+   "symbol": "POXXED",
+   "name": "Monkey Pox CTO",
+   "raw": "2000000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 2445.4613488356263,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "3ys7qBqJmMiBq5GNZgiij8HXAwUKPVv4nYuUxG7DNmoF",
+   "symbol": "$mfer",
+   "name": "mfercoin at solana",
+   "raw": "20000000000000000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 0.4160492521799997,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "3EsB4m2NKmoeAMt38M6YAsCAejsM1xGLpefxHMwEqSDh",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "37UWxPz23pVXpTNf3dnJeM9cqXTTyg4m5kYvDB27dyjF",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "9UFoZBPswibT1fWHJBNdBJ4wyKVVpJXNxfdHZnJmoon",
+   "symbol": "Parax",
+   "name": "Parabolic",
+   "raw": "92000000000",
+   "decimals": 9,
+   "priceUsd": 0.00009295175884,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 36772.659224744246,
+   "bestPoolReserveUsd": 19906.4342,
+   "topPools": [
+    {
+     "name": "Parax / SOL",
+     "address": "6Pt6XBvkBCt2qWUkDJJG8FKdUxfpAHcScrozJLLzTBSS",
+     "reserveUsd": 19906.4342,
+     "volume24hUsd": 0
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "y5WQdioXaPKEEUPA9HfLpJjkxrxA5DT12zHY95xtoh6",
+   "symbol": "$GIVE",
+   "name": "The Solana Giving Tree",
+   "raw": "1500000000000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 714.4664183682935,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "FDF8U4BgbBbQkRHWXTqFADQ24VaGnh6EZwhTDNzRdg7J",
+   "symbol": "KARAK",
+   "name": "KARAK",
+   "raw": "783619000000000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 0.37028702766418875,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "AmhTypbBSRMnyQBgqZfjKwvW7ymu4yEuthjDbAaGW8A8",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "6000000000000",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "DefaB11JD5TNNjvbzZ7DajtMuRCGYBxMXobNHC4kzvQ4",
+   "symbol": "SNORT",
+   "name": "Snorter",
+   "raw": "200000000000000",
+   "decimals": 9,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 8.745989302383032,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "54R47iVYKnev1VxVb3od1NVJcyJ5R3owpZawuoaftJYq",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "35559",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "HJqj1Gp1EbUWQweJJak5Kf657iqiiRQXiJttXQqJNvrQ",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "AURYydfxJib1ZkTir1Jn1J9ECYUtjb6rKQVmtYaixWPP",
+   "symbol": "AURY",
+   "name": "Aurory",
+   "raw": "10000000",
+   "decimals": 9,
+   "priceUsd": 0.01530074667,
+   "volume24hUsd": 18.0030832461,
+   "totalReserveUsd": 71598.04096501625,
+   "bestPoolReserveUsd": 177119.2894,
+   "topPools": [
+    {
+     "name": "AURY / USDC",
+     "address": "Gr7WKYBqRLt7oUkjZ54LSbiUf8EgNWcj3ogtN8dKbfeb",
+     "reserveUsd": 177119.2894,
+     "volume24hUsd": 12.8959011536
+    }
+   ],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "EknvmfwCNn1QkpY4WsVdmLAQNYT5LZH4cJMGBEJkF51i",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "F7wCHRTW9bwmVaLT7ZTQKvJG4XppUqd6N3eGpy2qvibV",
+   "symbol": "?",
+   "name": "Unknown token",
+   "raw": "1",
+   "decimals": 0,
+   "priceUsd": null,
+   "volume24hUsd": null,
+   "totalReserveUsd": null,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  },
+  {
+   "mint": "CtDRsW2UNZeRs6NjnvuxPsMg3BFKZiuBpGDVvYY2GM6W",
+   "symbol": "MON",
+   "name": "OFFICIAL MONAD",
+   "raw": "7500000000000000",
+   "decimals": 6,
+   "priceUsd": null,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 121.34591354460547,
+   "bestPoolReserveUsd": null,
+   "topPools": [],
+   "quoteOutRaw": null
+  }
+ ],
+ "quotesTried": 8,
+ "quotesOk": 7,
+ "balancesSource": "solana-rpc",
+ "wallet": "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS"
+}

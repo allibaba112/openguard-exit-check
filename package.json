@@ -1,0 +1,28 @@
+{
+  "name": "openguard-exit-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenGuard Exit Check: paste a Solana wallet and see what you could really sell today, what it would cost, and how long it would take. CoinGecko API + Solana.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "esbuild web/app.ts --bundle --minify --format=esm --target=es2022 --outfile=public/app.js && cp web/index.html web/style.css web/icon.svg public/",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p web",
+    "test": "node --test test/*.test.ts",
+    "dev": "npm run build && wrangler dev",
+    "record": "node scripts/record-sample.ts",
+    "screenshots": "node scripts/screenshots.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261203.1",
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "^26.0.0",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.171.0"
+  }
+}

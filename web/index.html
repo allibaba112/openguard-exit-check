@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OpenGuard Exit Check: what could you really sell today?</title>
+<meta name="description" content="Paste a Solana wallet and see which tokens you could really sell today, what it would cost, and how many days it would take. Read-only. CoinGecko API data.">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header class="bar">
+  <span class="brand"><img src="/icon.svg" width="24" height="24" alt=""> OpenGuard <b>Exit Check</b></span>
+  <span id="badge" class="badge" hidden></span>
+</header>
+<main>
+  <section class="intro">
+    <h1>If you had to leave today, what would you get?</h1>
+    <p class="lead">Paste a Solana wallet. See what you could really sell, what dumping it would cost, and how long a quiet exit takes.</p>
+    <form id="form" novalidate>
+      <label for="address">Solana wallet address</label>
+      <input id="address" name="address" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="44" placeholder="e.g. H8sMJS…WjS" aria-describedby="hint">
+      <fieldset class="speed">
+        <legend>Sell speed <span class="muted">(share of daily volume)</span></legend>
+        <label><input type="radio" name="speed" value="5"><span>Careful<small>5%</small></span></label>
+        <label><input type="radio" name="speed" value="10" checked><span>Normal<small>10%</small></span></label>
+        <label><input type="radio" name="speed" value="25"><span>Fast<small>25%</small></span></label>
+      </fieldset>
+      <button class="primary" type="submit">Check exit</button>
+      <button class="link" type="button" id="sample">Try a sample wallet</button>
+      <p id="hint" class="hint">Read-only. No wallet connection. We never ask for keys.</p>
+    </form>
+  </section>
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <section id="result" class="result" hidden aria-labelledby="result-h">
+    <h2 id="result-h" class="sr">Exit report</h2>
+    <dl class="totals">
+      <div><dt>Paper value</dt><dd id="paper">–</dd></div>
+      <div class="key"><dt>Realistic exit</dt><dd id="realistic">–</dd><dd id="gap" class="gap"></dd></div>
+      <div><dt>Sellable today without moving the market</dt><dd id="sellable">–</dd></div>
+    </dl>
+    <p id="meta" class="meta"></p>
+    <ul id="list" class="list"></ul>
+    <details class="how">
+      <summary>How we calculated this</summary>
+      <div id="how"></div>
+    </details>
+    <p class="attr">On-chain market data provided by <a href="https://www.geckoterminal.com" rel="noopener" target="_blank">GeckoTerminal</a> · Powered by <a href="https://www.coingecko.com/en/api" rel="noopener" target="_blank">CoinGecko API</a></p>
+  </section>
+  <dialog id="sheet" aria-labelledby="sheet-h">
+    <div class="sheet-head"><h2 id="sheet-h"></h2><button type="button" id="close" class="icon" aria-label="Close">×</button></div>
+    <dl id="sheet-body" class="facts"></dl>
+  </dialog>
+</main>
+<footer class="foot">
+  <p>Privacy: we keep no record of the wallets you check. Balances come from the Solana RPC, prices from CoinGecko, quotes from Jupiter. Not an audit, not financial advice.</p>
+  <p><a href="https://openguard-preswap.allibaba112.workers.dev" rel="noopener">Check one token before buying</a> · <a href="https://github.com/allibaba112/openguard-exit-check" rel="noopener">Source (MIT)</a></p>
+</footer>
+</body>
+</html>
