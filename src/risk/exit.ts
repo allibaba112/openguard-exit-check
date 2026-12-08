@@ -1,4 +1,5 @@
 import { ALWAYS_CLEAR, SPEEDS, THRESHOLDS, gradeFor, type Grade, type SpeedPct } from "./thresholds.ts";
+import type { JupiterQuote, JupiterStatus } from "../jupiter.ts";
 
 /** Market + balance facts for one holding, as cached (speed-independent). */
 export interface HoldingInput {
@@ -18,9 +19,32 @@ export interface HoldingInput {
   topPools: { name: string; address: string; reserveUsd: number; volume24hUsd: number }[];
   /** Live quote: USDC out (raw, 6 decimals) for selling the full balance. */
   quoteOutRaw: string | null;
+  /** What Jupiter said, including failures. Absent if the holding was never quoted (or in older recordings). */
+  jupiter?: JupiterQuote;
 }
 
 export type CostMethod = "quote" | "estimate" | "stable" | "none";
+
+/** Jupiter quote next to our own constant-product model, for one holding. */
+export interface ExitCheck {
+  status: JupiterStatus | "not-checked";
+  /** One plain sentence saying what happened. Always set. */
+  note: string;
+  /** USDC Jupiter would pay for the whole balance. */
+  quoteUsd: number | null;
+  /** 1 - quote / CoinGecko value. Can be negative when Jupiter pays more than CoinGecko's price. */
+  quoteHaircut: number | null;
+  /** Jupiter's own price-impact figure (fraction). */
+  priceImpact: number | null;
+  venues: string[];
+  /** Our constant-product model: haircut, and value x (1 - haircut). */
+  modelHaircut: number | null;
+  modelExitUsd: number | null;
+  /** quoteUsd - modelExitUsd. Positive means Jupiter pays more than our model said. */
+  gapUsd: number | null;
+  /** gapUsd as a share of the holding's paper value. */
+  gapShare: number | null;
+}
 
 export interface HoldingResult {
   mint: string;
@@ -42,6 +66,7 @@ export interface HoldingResult {
   positionShareOfLiquidity: number | null;
   topPools: HoldingInput["topPools"];
   sentence: string;
+  check: ExitCheck;
 }
 
 export interface WalletSummary {
@@ -51,6 +76,8 @@ export interface WalletSummary {
   noMarketCount: number;
   dustCount: number;
   dustValueUsd: number;
+  /** Totals over holdings that got a real Jupiter quote only. */
+  jupiter: { quoted: number; paperUsd: number; modelExitUsd: number; quotedExitUsd: number; gapUsd: number };
 }
 
 const isNum = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
@@ -99,6 +126,34 @@ function daysText(d: number, capped: boolean): string {
   return `${r} day${r === 1 ? "" : "s"}`;
 }
 
+const EMPTY_CHECK = { quoteUsd: null, quoteHaircut: null, priceImpact: null, venues: [], modelHaircut: null, modelExitUsd: null, gapUsd: null, gapShare: null } as const;
+const FAIL_NOTE: Record<Exclude<JupiterStatus, "ok">, string> = {
+  "no-route": "Jupiter found no route to sell the whole balance into USDC, so there is no quote to compare. The position may be too big for the pools it can reach, or the token may not trade. Treat the exit cost as unconfirmed.",
+  "rate-limited": "Jupiter's free quote limit was reached, so this was not quoted. The exit cost is our estimate. Try again in a minute.",
+  timeout: "Jupiter did not answer in time, so this was not quoted. The exit cost is our estimate.",
+  unavailable: "Jupiter's quote service gave no usable answer, so this was not quoted. The exit cost is our estimate.",
+};
+
+/** Compare Jupiter's quote with our model. Never invents a number: failures keep every figure null. */
+export function buildCheck(h: HoldingInput, valueUsd: number, reserve: number | null, stable: boolean): ExitCheck {
+  if (stable) return { ...EMPTY_CHECK, venues: [], status: "not-checked", note: "Not quoted: stablecoins and SOL are graded Clear without a quote." };
+  // Older recordings only kept the raw quote; treat it as an "ok" quote with no impact figure.
+  const jq: JupiterQuote | undefined = h.jupiter ?? (h.quoteOutRaw ? { status: "ok", outRaw: h.quoteOutRaw, priceImpact: null } : undefined);
+  if (!jq) return { ...EMPTY_CHECK, venues: [], status: "not-checked", note: "Not quoted: only the largest holdings by value are checked, to stay inside Jupiter's free limit." };
+  const modelHaircut = reserve && valueUsd > 0 ? cpmmCost(valueUsd, reserve) : null;
+  const modelExitUsd = modelHaircut === null ? null : valueUsd * (1 - modelHaircut);
+  if (jq.status !== "ok" || !jq.outRaw || valueUsd <= 0) {
+    return { ...EMPTY_CHECK, venues: [], status: jq.status === "ok" ? "unavailable" : jq.status, note: FAIL_NOTE[jq.status === "ok" ? "unavailable" : jq.status], modelHaircut, modelExitUsd };
+  }
+  const quoteUsd = toUiAmount(jq.outRaw, 6);
+  const gapUsd = modelExitUsd === null ? null : quoteUsd - modelExitUsd;
+  return {
+    status: "ok", quoteUsd, quoteHaircut: 1 - quoteUsd / valueUsd, priceImpact: jq.priceImpact ?? null, venues: jq.venues ?? [],
+    modelHaircut, modelExitUsd, gapUsd, gapShare: gapUsd === null ? null : gapUsd / valueUsd,
+    note: "Jupiter quote for selling the whole balance into USDC, next to our model.",
+  };
+}
+
 export function evaluateHolding(h: HoldingInput, speed: SpeedPct): HoldingResult {
   const share = SPEEDS[speed];
   const amount = toUiAmount(h.raw, h.decimals);
@@ -116,6 +171,7 @@ export function evaluateHolding(h: HoldingInput, speed: SpeedPct): HoldingResult
   if (!price || (!stable && (!vol || !reserve))) {
     return { ...base, grade: "no-market", cost: null, costMethod: "none", days: null, daysCapped: false,
       sellableTodayUsd: 0, quoteUsd: null,
+      check: { ...EMPTY_CHECK, venues: [], status: "not-checked", note: "Not quoted: there is no market we can see." },
       sentence: !price ? "CoinGecko has no price for this token, so it is not counted." : "No pool or no trading in the last 24 hours, so there is no market we can see." };
   }
   const days = vol ? daysToExit(valueUsd, vol, share) : 0;
@@ -133,18 +189,25 @@ export function evaluateHolding(h: HoldingInput, speed: SpeedPct): HoldingResult
   const sentence = stable
     ? `Deep market; not quoted. Selling all of it would take ${daysText(days, daysCapped)} at ${speedTxt}.`
     : `Selling all of it would cost ${pct(cost)}${costMethod === "estimate" ? " (estimate)" : ""} and take ${daysText(days, daysCapped)} at ${speedTxt}.`;
-  return { ...base, grade, cost, costMethod, days, daysCapped, sellableTodayUsd, quoteUsd, sentence };
+  const check = buildCheck(h, valueUsd, reserve, stable);
+  return { ...base, grade, cost, costMethod, days, daysCapped, sellableTodayUsd, quoteUsd, sentence, check };
 }
 
 export function evaluateWallet(holdings: HoldingInput[], speed: SpeedPct): { holdings: HoldingResult[]; summary: WalletSummary } {
   const all = holdings.map((h) => evaluateHolding(h, speed)).sort((a, b) => b.valueUsd - a.valueUsd);
-  const summary: WalletSummary = { paperValueUsd: 0, realisticExitUsd: 0, sellableTodayUsd: 0, noMarketCount: 0, dustCount: 0, dustValueUsd: 0 };
+  const summary: WalletSummary = { paperValueUsd: 0, realisticExitUsd: 0, sellableTodayUsd: 0, noMarketCount: 0, dustCount: 0, dustValueUsd: 0,
+    jupiter: { quoted: 0, paperUsd: 0, modelExitUsd: 0, quotedExitUsd: 0, gapUsd: 0 } };
   const shown: HoldingResult[] = [];
   for (const r of all) {
     if (r.grade === "no-market") { summary.noMarketCount++; shown.push(r); continue; }
     summary.paperValueUsd += r.valueUsd;
     summary.realisticExitUsd += r.valueUsd * (1 - (r.cost ?? 0));
     summary.sellableTodayUsd += r.sellableTodayUsd;
+    const c = r.check;
+    if (c.status === "ok" && c.quoteUsd !== null && c.modelExitUsd !== null && c.gapUsd !== null) {
+      const j = summary.jupiter;
+      j.quoted++; j.paperUsd += r.valueUsd; j.modelExitUsd += c.modelExitUsd; j.quotedExitUsd += c.quoteUsd; j.gapUsd += c.gapUsd;
+    }
     if (r.valueUsd < THRESHOLDS.dustUsd) { summary.dustCount++; summary.dustValueUsd += r.valueUsd; continue; }
     shown.push(r);
   }

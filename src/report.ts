@@ -1,5 +1,5 @@
 import { tokensMulti, walletBalancesCg, type CgEnv, type Plan } from "./coingecko.ts";
-import { quoteToUsdc } from "./jupiter.ts";
+import { JUPITER_LABEL, quoteSell, type JupiterStatus } from "./jupiter.ts";
 import { evaluateWallet, toUiAmount, type HoldingInput } from "./risk/exit.ts";
 import { ALWAYS_CLEAR, THRESHOLDS, WSOL_MINT, type SpeedPct } from "./risk/thresholds.ts";
 import { walletBalances, type RawBalance, type RpcEnv } from "./solana.ts";
@@ -19,7 +19,7 @@ export interface Snapshot {
   balancesSource: "coingecko" | "solana-rpc";
 }
 
-export type Env = CgEnv & RpcEnv;
+export type Env = CgEnv & RpcEnv & { JUPITER_BASE?: string };
 
 export async function buildSnapshot(owner: string, env: Env, f: typeof fetch = fetch, now = new Date()): Promise<Snapshot> {
   // Analyst plan: CoinGecko's value-ranked wallet balances. Otherwise (or if it fails): Solana RPC.
@@ -55,11 +55,21 @@ export async function buildSnapshot(owner: string, env: Env, f: typeof fetch = f
   let ok = 0;
   for (let i = 0; i < toQuote.length; i += 4) {
     await Promise.all(toQuote.slice(i, i + 4).map(async (h) => {
-      h.quoteOutRaw = await quoteToUsdc(h.mint, h.raw, f);
-      if (h.quoteOutRaw) ok++;
+      h.jupiter = await quoteSell(h.mint, h.raw, f, { base: env.JUPITER_BASE });
+      h.quoteOutRaw = h.jupiter.outRaw ?? null;
+      if (h.jupiter.status === "ok") ok++;
     }));
   }
   return { asOf: now.toISOString(), plan, totalMints: spl.length, processedMints: picked.length, holdings, quotesTried: toQuote.length, quotesOk: ok, balancesSource };
+}
+
+function quoteStatusCounts(snap: Snapshot): Record<JupiterStatus, number> {
+  const out: Record<JupiterStatus, number> = { ok: 0, "no-route": 0, "rate-limited": 0, timeout: 0, unavailable: 0 };
+  for (const h of snap.holdings) {
+    const s = h.jupiter?.status ?? (h.quoteOutRaw ? "ok" : null);
+    if (s) out[s]++;
+  }
+  return out;
 }
 
 export function reportFrom(snap: Snapshot, speed: SpeedPct, source: "live" | "sample") {
@@ -67,7 +77,8 @@ export function reportFrom(snap: Snapshot, speed: SpeedPct, source: "live" | "sa
   return {
     source, plan: snap.plan, asOf: snap.asOf, speed,
     totalMints: snap.totalMints, processedMints: snap.processedMints,
-    quotes: { tried: snap.quotesTried, ok: snap.quotesOk }, balancesSource: snap.balancesSource ?? "solana-rpc",
+    quotes: { tried: snap.quotesTried, ok: snap.quotesOk, byStatus: quoteStatusCounts(snap), source: JUPITER_LABEL, max: MAX_QUOTES },
+    balancesSource: snap.balancesSource ?? "solana-rpc",
     summary, holdings, thresholds: THRESHOLDS,
   };
 }

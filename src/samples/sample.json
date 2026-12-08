@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-06T15:25:27.936Z",
+ "asOf": "2026-12-08T21:48:39.263Z",
  "plan": "keyless",
  "totalMints": 1064,
  "processedMints": 100,
@@ -8,18 +8,18 @@
    "mint": "SOL",
    "symbol": "SOL",
    "name": "Solana",
-   "raw": "39913287571016",
+   "raw": "22283566406139",
    "decimals": 9,
-   "priceUsd": 60.5646433687,
-   "volume24hUsd": 2101028487.46561,
-   "totalReserveUsd": 16055085248.594042,
-   "bestPoolReserveUsd": 1940240719.6297,
+   "priceUsd": 59.9310127481,
+   "volume24hUsd": 2251529660.19636,
+   "totalReserveUsd": 16052978187.261734,
+   "bestPoolReserveUsd": 1908807075.7113,
    "topPools": [
     {
      "name": "MONERO / SOL",
      "address": "HWwd82pM8UbLybbBMfCnBKJNikThREAF8nHTh9Jp9g8c",
-     "reserveUsd": 1940240719.6297,
-     "volume24hUsd": 3848612.88133408
+     "reserveUsd": 1908807075.7113,
+     "volume24hUsd": 3379463.52448798
     }
    ],
    "quoteOutRaw": null
@@ -43,16 +43,16 @@
    "name": "BAKED",
    "raw": "958070000",
    "decimals": 6,
-   "priceUsd": 0.00006071491095,
-   "volume24hUsd": 0.3935612385,
-   "totalReserveUsd": 14366.022824551883,
-   "bestPoolReserveUsd": 26271.2861,
+   "priceUsd": 0.00006155664707,
+   "volume24hUsd": 81.6244149795,
+   "totalReserveUsd": 14453.92173110099,
+   "bestPoolReserveUsd": 25941.2341,
    "topPools": [
     {
      "name": "BAKED / SOL",
      "address": "AGSfWxZ6sg9rCxPaVGUN1uXjBYWNuK1Jq59vDLRY42BK",
-     "reserveUsd": 26271.2861,
-     "volume24hUsd": 0.3935612385
+     "reserveUsd": 25941.2341,
+     "volume24hUsd": 81.6244149795
     }
    ],
    "quoteOutRaw": null
@@ -63,16 +63,16 @@
    "name": "Brett",
    "raw": "1000000000",
    "decimals": 9,
-   "priceUsd": 0.00006049380389,
-   "volume24hUsd": 0.498502847,
-   "totalReserveUsd": 17607.253330967975,
-   "bestPoolReserveUsd": 35415.2175,
+   "priceUsd": 0.0000610346123,
+   "volume24hUsd": 23.6317966229,
+   "totalReserveUsd": 17722.432022643585,
+   "bestPoolReserveUsd": 34630.3009,
    "topPools": [
     {
      "name": "BRETT / SOL",
      "address": "AyjpwPZVkEqN6r4R9MyzkqcdzW1LwsBppuV8Ns55Mqvb",
-     "reserveUsd": 35415.2175,
-     "volume24hUsd": 0.498502847
+     "reserveUsd": 34630.3009,
+     "volume24hUsd": 23.6317966229
     }
    ],
    "quoteOutRaw": null
@@ -120,7 +120,7 @@
    "mint": "EGMc4ZTV5jedzDXUpsgXwW8qPRgXzqL4zZRqsN82srho",
    "symbol": "BABYSOL",
    "name": "The Official BabySol",
-   "raw": "694434659447715",
+   "raw": "712420523583015",
    "decimals": 2,
    "priceUsd": null,
    "volume24hUsd": 0,
@@ -148,16 +148,16 @@
    "name": "End Federal Reserve",
    "raw": "36000000",
    "decimals": 6,
-   "priceUsd": 0.00000471427954,
-   "volume24hUsd": 0,
-   "totalReserveUsd": 3760.039241165199,
-   "bestPoolReserveUsd": 6698.5609,
+   "priceUsd": 0.000004845513897,
+   "volume24hUsd": 27.8136974731,
+   "totalReserveUsd": 3883.868657442193,
+   "bestPoolReserveUsd": 6532.1761,
    "topPools": [
     {
      "name": "EFR / SOL",
      "address": "FCW2hPrBKGEoiE6srJtHQjEQ6j6tfTRZSvAmRX4dSbPv",
-     "reserveUsd": 6698.5609,
-     "volume24hUsd": 0
+     "reserveUsd": 6532.1761,
+     "volume24hUsd": 27.8136974731
     }
    ],
    "quoteOutRaw": null
@@ -181,16 +181,16 @@
    "name": "NATIX Network",
    "raw": "6000000000",
    "decimals": 6,
-   "priceUsd": 0.0001210019371,
-   "volume24hUsd": 25043.1198156811,
-   "totalReserveUsd": 127313.20190150735,
-   "bestPoolReserveUsd": 188803.7366,
+   "priceUsd": 0.0001340509351,
+   "volume24hUsd": 32305.6183173847,
+   "totalReserveUsd": 134581.34497464457,
+   "bestPoolReserveUsd": 200667.954,
    "topPools": [
     {
      "name": "NATIX / USDC",
      "address": "EE1i59YUAELZj4qe8sHgsYd7wYuwe2YRoJMmkCjJEiGt",
-     "reserveUsd": 188803.7366,
-     "volume24hUsd": 16367.6193124427
+     "reserveUsd": 200667.954,
+     "volume24hUsd": 18084.2657488094
     }
    ],
    "quoteOutRaw": null
@@ -292,19 +292,29 @@
    "name": "Lido Staked SOL",
    "raw": "32588365088",
    "decimals": 9,
-   "priceUsd": 68.8063942591,
-   "volume24hUsd": 66998.525664473,
-   "totalReserveUsd": 267825.5008915321,
-   "bestPoolReserveUsd": 262546.0139,
+   "priceUsd": 66.6271929731,
+   "volume24hUsd": 25849.5024195199,
+   "totalReserveUsd": 264322.4969102407,
+   "bestPoolReserveUsd": 258356.227,
    "topPools": [
     {
      "name": "stSOL / USDC",
      "address": "6a1CsrpeZubDjEJE9s1CMVheB6HWM5d7m1cj2jkhyXhj",
-     "reserveUsd": 262546.0139,
-     "volume24hUsd": 41628.6342406917
+     "reserveUsd": 258356.227,
+     "volume24hUsd": 15838.9559126154
     }
    ],
-   "quoteOutRaw": "2241089216"
+   "quoteOutRaw": "2171323711",
+   "jupiter": {
+    "status": "ok",
+    "outRaw": "2171323711",
+    "priceImpact": 0.002658279386192076,
+    "venues": [
+     "Saber",
+     "Mercurial",
+     "BisonFi"
+    ]
+   }
   },
   {
    "mint": "8fydACnYBy1kyFcYmNQUfgFVA8amCxCuTwTDrf5SHuRr",
@@ -325,16 +335,16 @@
    "name": "DUST Protocol",
    "raw": "4198540710",
    "decimals": 9,
-   "priceUsd": 0.005908657143,
-   "volume24hUsd": 210.4519147837,
-   "totalReserveUsd": 21097.54554107486,
-   "bestPoolReserveUsd": 3925.1014,
+   "priceUsd": 0.005875682389,
+   "volume24hUsd": 76.9652530592,
+   "totalReserveUsd": 21056.07600630827,
+   "bestPoolReserveUsd": 3898.2761,
    "topPools": [
     {
      "name": "DUST / USDC",
      "address": "DySLzKey6Aqwaydi3QgpauewUtKjURaAza4rJZxkznHN",
-     "reserveUsd": 3925.1014,
-     "volume24hUsd": 118.3731741817
+     "reserveUsd": 3898.2761,
+     "volume24hUsd": 42.4387990709
     }
    ],
    "quoteOutRaw": null
@@ -371,19 +381,28 @@
    "name": "NackteMark",
    "raw": "1297760000000",
    "decimals": 9,
-   "priceUsd": 0.106695327,
-   "volume24hUsd": 979.677161507,
-   "totalReserveUsd": 16967.311290782483,
-   "bestPoolReserveUsd": 34014.3573,
+   "priceUsd": 0.1014665863,
+   "volume24hUsd": 863.5699785074,
+   "totalReserveUsd": 16375.420319286724,
+   "bestPoolReserveUsd": 32598.9907,
    "topPools": [
     {
      "name": "NAKMAK / SOL",
      "address": "88XGa38CzeTzWHpHYs98SZHiiQG2sj5S6aLUbRFDy8DJ",
-     "reserveUsd": 34014.3573,
-     "volume24hUsd": 979.677161507
+     "reserveUsd": 32598.9907,
+     "volume24hUsd": 863.5699785074
     }
    ],
-   "quoteOutRaw": "137925209"
+   "quoteOutRaw": "129354864",
+   "jupiter": {
+    "status": "ok",
+    "outRaw": "129354864",
+    "priceImpact": 0.012766861479450563,
+    "venues": [
+     "Raydium CP",
+     "BisonFi"
+    ]
+   }
   },
   {
    "mint": "3jF7ioXGrbDAmmqWnudt177fFnjafX9rguEVVEEuBT4u",
@@ -411,16 +430,16 @@
    "name": "Moon Roll Coin",
    "raw": "500000000000",
    "decimals": 9,
-   "priceUsd": 0.0006415527697,
-   "volume24hUsd": 1974.9848114697,
-   "totalReserveUsd": 34935.26944913414,
-   "bestPoolReserveUsd": 54956.7829,
+   "priceUsd": 0.0006359441173,
+   "volume24hUsd": 662.5842174923,
+   "totalReserveUsd": 34551.525364411515,
+   "bestPoolReserveUsd": 53950.6172,
    "topPools": [
     {
      "name": "MRC / SOL",
      "address": "CatNDwTaFZHGjryUGDnHUChZ3mtJBezPN5e6AZw3k8XF",
-     "reserveUsd": 54956.7829,
-     "volume24hUsd": 1817.4272835764
+     "reserveUsd": 53950.6172,
+     "volume24hUsd": 616.9161353643
     }
    ],
    "quoteOutRaw": null
@@ -457,16 +476,16 @@
    "name": "BaoBaoSol",
    "raw": "500000000",
    "decimals": 6,
-   "priceUsd": 0.00003851155115,
-   "volume24hUsd": 112.4815637882,
-   "totalReserveUsd": 16247.959163305091,
-   "bestPoolReserveUsd": 20793.9289,
+   "priceUsd": 0.00004021383692,
+   "volume24hUsd": 0,
+   "totalReserveUsd": 16733.12983461338,
+   "bestPoolReserveUsd": 20434.5378,
    "topPools": [
     {
      "name": "baos / SOL",
      "address": "J2Ms2iGyap4ePrkuEx2rnn4FtaRVjwqKkC2gKHX1frAV",
-     "reserveUsd": 20793.9289,
-     "volume24hUsd": 112.4815637882
+     "reserveUsd": 20434.5378,
+     "volume24hUsd": 0
     }
    ],
    "quoteOutRaw": null
@@ -490,16 +509,16 @@
    "name": "WATER",
    "raw": "3440628688150",
    "decimals": 6,
-   "priceUsd": 0.000002714643445,
-   "volume24hUsd": 17.3438913256,
-   "totalReserveUsd": 131568.84763286583,
-   "bestPoolReserveUsd": 259187.0069,
+   "priceUsd": 0.000002656000687,
+   "volume24hUsd": 12.4728564205,
+   "totalReserveUsd": 129359.49599821828,
+   "bestPoolReserveUsd": 253539.856,
    "topPools": [
     {
      "name": "$WATER / SOL",
      "address": "2c9F3UnMBxftqeSmsSCBw5yXjwD9hXFsMLXti9mqTwpr",
-     "reserveUsd": 259187.0069,
-     "volume24hUsd": 17.3438913256
+     "reserveUsd": 253539.856,
+     "volume24hUsd": 12.4728564205
     }
    ],
    "quoteOutRaw": null
@@ -523,16 +542,16 @@
    "name": "SpiderSwap",
    "raw": "1000000000",
    "decimals": 9,
-   "priceUsd": 0.001887072191,
-   "volume24hUsd": 3234.5921737242,
-   "totalReserveUsd": 97473.24785507978,
-   "bestPoolReserveUsd": 155212.4992,
+   "priceUsd": 0.001677808394,
+   "volume24hUsd": 571.322685713891,
+   "totalReserveUsd": 90177.9337716941,
+   "bestPoolReserveUsd": 138983.4458,
    "topPools": [
     {
      "name": "SPDR / SOL",
      "address": "CyLBEHfCYK1jVsTe8kdE3Pw3VSgF3U47UHBzt1znT5jT",
-     "reserveUsd": 155212.4992,
-     "volume24hUsd": 680.0051744571
+     "reserveUsd": 138983.4458,
+     "volume24hUsd": 76.5826121309
     }
    ],
    "quoteOutRaw": null
@@ -543,19 +562,22 @@
    "name": "Access Protocol",
    "raw": "307972866480481",
    "decimals": 6,
-   "priceUsd": 0.0001089649146,
-   "volume24hUsd": 3965.657179787,
-   "totalReserveUsd": 3521.991666097524,
-   "bestPoolReserveUsd": 1828.0408,
+   "priceUsd": 0.0001133801293,
+   "volume24hUsd": 1453.6440964974,
+   "totalReserveUsd": 3524.766174835045,
+   "bestPoolReserveUsd": 1839.0704,
    "topPools": [
     {
      "name": "ACS / SOL",
      "address": "Go1hKVCy6mJA5usvHNV74KjkexXG2AUporDMeda5icmb",
-     "reserveUsd": 1828.0408,
-     "volume24hUsd": 3796.017031717
+     "reserveUsd": 1839.0704,
+     "volume24hUsd": 1376.888033687
     }
    ],
-   "quoteOutRaw": null
+   "quoteOutRaw": null,
+   "jupiter": {
+    "status": "no-route"
+   }
   },
   {
    "mint": "ohCCzbBoC831o42QWSHtjF6jcnxzENjBeiwu9rMtZpU",
@@ -576,16 +598,16 @@
    "name": "Official Elon Coin",
    "raw": "4114126",
    "decimals": 6,
-   "priceUsd": 0.0001661851337,
-   "volume24hUsd": 42.4298719516,
-   "totalReserveUsd": 52262.53618725661,
-   "bestPoolReserveUsd": 85157.434,
+   "priceUsd": 0.0001642342456,
+   "volume24hUsd": 26.9707778821,
+   "totalReserveUsd": 51965.288811192935,
+   "bestPoolReserveUsd": 83608.7049,
    "topPools": [
     {
      "name": "ELON / SOL",
      "address": "5c4znipkjwGe9PFJay3EswDr3kxAmg2FX1CJsggybEjh",
-     "reserveUsd": 85157.434,
-     "volume24hUsd": 42.4298719516
+     "reserveUsd": 83608.7049,
+     "volume24hUsd": 26.9707778821
     }
    ],
    "quoteOutRaw": null
@@ -648,16 +670,16 @@
    "name": "HampterFi",
    "raw": "420",
    "decimals": 0,
-   "priceUsd": 8.155743164e-10,
-   "volume24hUsd": 5.519519343,
-   "totalReserveUsd": 3734.9578950237938,
-   "bestPoolReserveUsd": 98.8619,
+   "priceUsd": 8.135121095e-10,
+   "volume24hUsd": 1.7593794209,
+   "totalReserveUsd": 3734.1738037174487,
+   "bestPoolReserveUsd": 98.7663,
    "topPools": [
     {
      "name": "HMTR / USDC",
      "address": "HF7E2b13dV1GW9G5Me1AZh11WYceai5F9RCTkozryrh3",
-     "reserveUsd": 98.8619,
-     "volume24hUsd": 1.7410511353
+     "reserveUsd": 98.7663,
+     "volume24hUsd": 0.5066328355
     }
    ],
    "quoteOutRaw": null
@@ -670,7 +692,7 @@
    "decimals": 6,
    "priceUsd": null,
    "volume24hUsd": 0,
-   "totalReserveUsd": 467860.44770823297,
+   "totalReserveUsd": 387845.07631152007,
    "bestPoolReserveUsd": null,
    "topPools": [],
    "quoteOutRaw": null
@@ -684,12 +706,12 @@
    "priceUsd": 3.482366958e-7,
    "volume24hUsd": 0,
    "totalReserveUsd": 25190.82161001125,
-   "bestPoolReserveUsd": 52110.0453,
+   "bestPoolReserveUsd": 52677.8883,
    "topPools": [
     {
      "name": "MARU / SOL",
      "address": "HkVu7MiG6SddqPui6JWV1tCRWjxSoDjnnrW4Rbo1CbxH",
-     "reserveUsd": 52110.0453,
+     "reserveUsd": 52677.8883,
      "volume24hUsd": 0
     }
    ],
@@ -727,16 +749,16 @@
    "name": "PopDog",
    "raw": "4000000",
    "decimals": 6,
-   "priceUsd": 0.0002387224242,
-   "volume24hUsd": 386.2331128538,
-   "totalReserveUsd": 21560.356324636134,
-   "bestPoolReserveUsd": 39841.6675,
+   "priceUsd": 0.0002421312788,
+   "volume24hUsd": 514.6343992183,
+   "totalReserveUsd": 21454.280319240017,
+   "bestPoolReserveUsd": 39449.0713,
    "topPools": [
     {
      "name": "POPDOG / SOL",
      "address": "FmLmM2C3svyMmRwzTmnEjGnA5cD4YBLuPoQPixqZJG15",
-     "reserveUsd": 39841.6675,
-     "volume24hUsd": 381.8482227532
+     "reserveUsd": 39449.0713,
+     "volume24hUsd": 504.5906440227
     }
    ],
    "quoteOutRaw": null
@@ -749,7 +771,7 @@
    "decimals": 9,
    "priceUsd": null,
    "volume24hUsd": 0,
-   "totalReserveUsd": 27.67459542031637,
+   "totalReserveUsd": 27.89360348538051,
    "bestPoolReserveUsd": null,
    "topPools": [],
    "quoteOutRaw": null
@@ -799,19 +821,27 @@
    "name": "Solend",
    "raw": "3304700526",
    "decimals": 6,
-   "priceUsd": 0.1562344887,
-   "volume24hUsd": 71.89391445757,
-   "totalReserveUsd": 64271.26332518703,
-   "bestPoolReserveUsd": 3786.8932,
+   "priceUsd": 0.1553591338,
+   "volume24hUsd": 287.954621203775,
+   "totalReserveUsd": 64273.6427737736,
+   "bestPoolReserveUsd": 3817.4076,
    "topPools": [
     {
      "name": "SLND / USDC",
      "address": "GhosXH9yZPxqSyTHqJtXQt6w65YfiGjKXcEXciX1P3z8",
-     "reserveUsd": 3786.8932,
-     "volume24hUsd": 26.2071502872
+     "reserveUsd": 3817.4076,
+     "volume24hUsd": 152.1761433572
     }
    ],
-   "quoteOutRaw": "404230986"
+   "quoteOutRaw": "404117367",
+   "jupiter": {
+    "status": "ok",
+    "outRaw": "404117367",
+    "priceImpact": 0.21107379751053879,
+    "venues": [
+     "Orca V2"
+    ]
+   }
   },
   {
    "mint": "Cjb4cuX4trGU9qTXR825PFj24xEMv9ewj1ps9QFtpump",
@@ -869,7 +899,7 @@
    "mint": "DcwF8hLZLm28NtNGuoHtdWEMucqgeUEHJa3oJbuYhqVu",
    "symbol": "💰",
    "name": "Money Bag",
-   "raw": "2888332091996475",
+   "raw": "2889047110693125",
    "decimals": 1,
    "priceUsd": null,
    "volume24hUsd": 0,
@@ -897,16 +927,16 @@
    "name": "NeverZero",
    "raw": "20000000",
    "decimals": 9,
-   "priceUsd": 0.3013687197,
-   "volume24hUsd": 160.1947374668,
-   "totalReserveUsd": 1312.6081581483568,
-   "bestPoolReserveUsd": 1385.2067,
+   "priceUsd": 0.3101671894,
+   "volume24hUsd": 354.334869459,
+   "totalReserveUsd": 1334.6285676319098,
+   "bestPoolReserveUsd": 1380.0075,
    "topPools": [
     {
      "name": "NEVERZERO / SOL",
      "address": "CRrWmxTNmY7n5usZbHpf8AsAa4nhdR5YvqKsembxG2qM",
-     "reserveUsd": 1385.2067,
-     "volume24hUsd": 160.1947374668
+     "reserveUsd": 1380.0075,
+     "volume24hUsd": 354.334869459
     }
    ],
    "quoteOutRaw": null
@@ -943,15 +973,15 @@
    "name": "Orbitt Token",
    "raw": "1100000000",
    "decimals": 9,
-   "priceUsd": 0.0002923069728,
+   "priceUsd": 0.0003198940609,
    "volume24hUsd": 0,
-   "totalReserveUsd": 4412.706343689243,
-   "bestPoolReserveUsd": 5003.9927,
+   "totalReserveUsd": 4596.902270171436,
+   "bestPoolReserveUsd": 4966.0407,
    "topPools": [
     {
      "name": "ORBT / SOL",
      "address": "2UfT57k2oE13nbRxfQgAPrpygu287wvC2a8YDPs3JJU5",
-     "reserveUsd": 5003.9927,
+     "reserveUsd": 4966.0407,
      "volume24hUsd": 0
     }
    ],
@@ -961,21 +991,31 @@
    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
    "symbol": "$WIF",
    "name": "dogwifhat",
-   "raw": "1410560088701",
+   "raw": "1405292845529",
    "decimals": 6,
-   "priceUsd": 0.1283733223,
-   "volume24hUsd": 743436.131794541,
-   "totalReserveUsd": 2477455.1290178024,
-   "bestPoolReserveUsd": 3566806.9885,
+   "priceUsd": 0.1211441615,
+   "volume24hUsd": 294444.785665257,
+   "totalReserveUsd": 2397068.035042767,
+   "bestPoolReserveUsd": 3410737.6518,
    "topPools": [
     {
      "name": "$WIF / SOL",
      "address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
-     "reserveUsd": 3566806.9885,
-     "volume24hUsd": 597504.860032233
+     "reserveUsd": 3410737.6518,
+     "volume24hUsd": 217804.040731998
     }
    ],
-   "quoteOutRaw": "164564016505"
+   "quoteOutRaw": "154949507017",
+   "jupiter": {
+    "status": "ok",
+    "outRaw": "154949507017",
+    "priceImpact": 0.09313750679876505,
+    "venues": [
+     "Raydium",
+     "BisonFi",
+     "Deriverse"
+    ]
+   }
   },
   {
    "mint": "AbktLHcNzEoZc9qfVgNaQhJbqDTEmLwsARY7JcTndsPg",
@@ -983,16 +1023,16 @@
    "name": "Station This",
    "raw": "1000000000",
    "decimals": 6,
-   "priceUsd": 0.00001339585155,
-   "volume24hUsd": 117.3386715982,
-   "totalReserveUsd": 21439.446598051774,
-   "bestPoolReserveUsd": 10835.5792,
+   "priceUsd": 0.00001385032272,
+   "volume24hUsd": 36.1735884685,
+   "totalReserveUsd": 21530.418493963793,
+   "bestPoolReserveUsd": 10729.1098,
    "topPools": [
     {
      "name": "MS2 / SOL",
      "address": "3gwq3YqeBqgtSu1b3pAwdEsWc4jiLT8VpMEbBNY5cqkp",
-     "reserveUsd": 10835.5792,
-     "volume24hUsd": 117.3386715982
+     "reserveUsd": 10729.1098,
+     "volume24hUsd": 36.1735884685
     }
    ],
    "quoteOutRaw": null
@@ -1003,16 +1043,16 @@
    "name": "PKR2",
    "raw": "1642000000",
    "decimals": 9,
-   "priceUsd": 0.004560490079,
-   "volume24hUsd": 1.7713521715,
-   "totalReserveUsd": 147.00550826960017,
-   "bestPoolReserveUsd": 65.0366,
+   "priceUsd": 0.004526695935,
+   "volume24hUsd": 0.51169400624,
+   "totalReserveUsd": 142.29213082680016,
+   "bestPoolReserveUsd": 63.8993,
    "topPools": [
     {
      "name": "PKR2 / SOL",
      "address": "3F7ZezqpCke3BYrwnYRhtFj89GZkbLqf71WZZxKFLyK1",
-     "reserveUsd": 65.0366,
-     "volume24hUsd": 0.7605396431
+     "reserveUsd": 63.8993,
+     "volume24hUsd": 0.237533862
     }
    ],
    "quoteOutRaw": null
@@ -1021,21 +1061,32 @@
    "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
    "symbol": "mSOL",
    "name": "Marinade staked SOL (mSOL)",
-   "raw": "1254145408828",
+   "raw": "1011765408828",
    "decimals": 9,
-   "priceUsd": 87.5812130287,
-   "volume24hUsd": 1615748.62855604,
-   "totalReserveUsd": 2055076.1659714908,
-   "bestPoolReserveUsd": 481185.2647,
+   "priceUsd": 85.2599330024,
+   "volume24hUsd": 1066330.0782154,
+   "totalReserveUsd": 1926750.7290767154,
+   "bestPoolReserveUsd": 467620.0009,
    "topPools": [
     {
      "name": "mSOL / SOL 0.01%",
      "address": "8EzbUfvcRT1Q6RL462ekGkgqbxsPmwC5FMLQZhSPMjJ3",
-     "reserveUsd": 481185.2647,
-     "volume24hUsd": 681321.875378613
+     "reserveUsd": 467620.0009,
+     "volume24hUsd": 466192.040372115
     }
    ],
-   "quoteOutRaw": "109657076250"
+   "quoteOutRaw": "86061510550",
+   "jupiter": {
+    "status": "ok",
+    "outRaw": "86061510550",
+    "priceImpact": 0.0018491796595275054,
+    "venues": [
+     "Meteora",
+     "Whirlpool",
+     "Raydium CLMM",
+     "BisonFi"
+    ]
+   }
   },
   {
    "mint": "5qNrCUQZMCFdmomDi9Qfg7pBEmuTXozd24vNB9b1Pss",
@@ -1082,11 +1133,18 @@
    "name": "Penguiana",
    "raw": "13600000000",
    "decimals": 6,
-   "priceUsd": null,
-   "volume24hUsd": 0,
-   "totalReserveUsd": 4727.969505451406,
-   "bestPoolReserveUsd": null,
-   "topPools": [],
+   "priceUsd": 0.00004262719194,
+   "volume24hUsd": 2.5593034329,
+   "totalReserveUsd": 3141.5802171499736,
+   "bestPoolReserveUsd": 3995.4097,
+   "topPools": [
+    {
+     "name": "PENGU / SOL",
+     "address": "45ysc9sgku62ta5buHnDwJeiSQvGmWHQ1eGcdcJ7PUMN",
+     "reserveUsd": 3995.4097,
+     "volume24hUsd": 2.5593034329
+    }
+   ],
    "quoteOutRaw": null
   },
   {
@@ -1106,21 +1164,30 @@
    "mint": "SHDWyBxihqiCj6YekG2GUr7wqKLeLAMK1gHZck9pL6y",
    "symbol": "SHDW",
    "name": "Shadow Token",
-   "raw": "9426325881601",
+   "raw": "1304304435800278",
    "decimals": 9,
-   "priceUsd": 0.007092156985,
-   "volume24hUsd": 60352.6529520722,
-   "totalReserveUsd": 524117.7847248993,
-   "bestPoolReserveUsd": 356441.143,
+   "priceUsd": 0.008862949539,
+   "volume24hUsd": 187668.17020921,
+   "totalReserveUsd": 549340.9074360761,
+   "bestPoolReserveUsd": 400201.6021,
    "topPools": [
     {
      "name": "SHDW / USDC",
      "address": "25bQ6UzZpgFgnU7MqZdqM9Axi6oJunytRL2LgXruDWZB",
-     "reserveUsd": 356441.143,
-     "volume24hUsd": 47865.5472407494
+     "reserveUsd": 400201.6021,
+     "volume24hUsd": 154865.24774474
     }
    ],
-   "quoteOutRaw": "66368371"
+   "quoteOutRaw": "10929978312",
+   "jupiter": {
+    "status": "ok",
+    "outRaw": "10929978312",
+    "priceImpact": 0.05285631036515048,
+    "venues": [
+     "Orca V2",
+     "BisonFi"
+    ]
+   }
   },
   {
    "mint": "JAtV6858pjrVfTLTHK5CSpzA7Woi5eN7eA6wd5ibJzxS",
@@ -1230,21 +1297,32 @@
    "mint": "mb1eu7TzEc71KxDpsmsKoucSSuuoGLv1drys1oP2jh6",
    "symbol": "MOBILE",
    "name": "Helium Mobile",
-   "raw": "368450265729931",
+   "raw": "365456928918928",
    "decimals": 6,
-   "priceUsd": 0.00003249582294,
-   "volume24hUsd": 3106.89604372785,
-   "totalReserveUsd": 117629.16962604673,
-   "bestPoolReserveUsd": 7408.6454,
+   "priceUsd": 0.00003420226341,
+   "volume24hUsd": 742.690125759892,
+   "totalReserveUsd": 117914.99413340572,
+   "bestPoolReserveUsd": 7567.1347,
    "topPools": [
     {
      "name": "HNT / MOBILE",
      "address": "45zpzzpZquaVv4BAdXfzNbuba7DAXV32d1sTrUh5wcnW",
-     "reserveUsd": 7408.6454,
-     "volume24hUsd": 1995.6394579648
+     "reserveUsd": 7567.1347,
+     "volume24hUsd": 458.7630381285
     }
    ],
-   "quoteOutRaw": "8706163318"
+   "quoteOutRaw": "8580871920",
+   "jupiter": {
+    "status": "ok",
+    "outRaw": "8580871920",
+    "priceImpact": 0.308767644459839,
+    "venues": [
+     "Helium Network",
+     "Whirlpool",
+     "Raydium CP",
+     "Raydium"
+    ]
+   }
   },
   {
    "mint": "C93kHK1w6KY4PWaQiVmpCzKfErix15i2MXUWE2fLe9Qg",
@@ -1252,16 +1330,16 @@
    "name": "Tokenize Emblem (Wormhole)",
    "raw": "100000",
    "decimals": 8,
-   "priceUsd": 0.005095412179,
-   "volume24hUsd": 4.2256294838,
-   "totalReserveUsd": 245.48844952539093,
-   "bestPoolReserveUsd": 435.3864,
+   "priceUsd": 0.005090240592,
+   "volume24hUsd": 1.2699960939,
+   "totalReserveUsd": 243.8010297987533,
+   "bestPoolReserveUsd": 423.5956,
    "topPools": [
     {
      "name": "TKX / USDT",
      "address": "GjAEnqSMxGc1bJYkKG7zXQtzzbFwR17SVi3B6HQseDox",
-     "reserveUsd": 435.3864,
-     "volume24hUsd": 2.098811504
+     "reserveUsd": 423.5956,
+     "volume24hUsd": 0.6307979531
     }
    ],
    "quoteOutRaw": null
@@ -1376,18 +1454,11 @@
    "name": "Parabolic",
    "raw": "92000000000",
    "decimals": 9,
-   "priceUsd": 0.00009295175884,
+   "priceUsd": null,
    "volume24hUsd": 0,
    "totalReserveUsd": 36772.659224744246,
-   "bestPoolReserveUsd": 19906.4342,
-   "topPools": [
-    {
-     "name": "Parax / SOL",
-     "address": "6Pt6XBvkBCt2qWUkDJJG8FKdUxfpAHcScrozJLLzTBSS",
-     "reserveUsd": 19906.4342,
-     "volume24hUsd": 0
-    }
-   ],
+   "bestPoolReserveUsd": null,
+   "topPools": [],
    "quoteOutRaw": null
   },
   {
@@ -1474,16 +1545,16 @@
    "name": "Aurory",
    "raw": "10000000",
    "decimals": 9,
-   "priceUsd": 0.01530074667,
-   "volume24hUsd": 18.0030832461,
-   "totalReserveUsd": 71598.04096501625,
-   "bestPoolReserveUsd": 177119.2894,
+   "priceUsd": 0.01404160947,
+   "volume24hUsd": 2158.1790287127,
+   "totalReserveUsd": 68869.9060543431,
+   "bestPoolReserveUsd": 172114.5236,
    "topPools": [
     {
      "name": "AURY / USDC",
      "address": "Gr7WKYBqRLt7oUkjZ54LSbiUf8EgNWcj3ogtN8dKbfeb",
-     "reserveUsd": 177119.2894,
-     "volume24hUsd": 12.8959011536
+     "reserveUsd": 172114.5236,
+     "volume24hUsd": 2127.2081400508
     }
    ],
    "quoteOutRaw": null

@@ -32,7 +32,7 @@ test("Analyst plan: balances from CoinGecko, key only in header, quote applied",
   const f = fake([
     { match: /wallets\/.+\/balances/, body: balancesDoc },
     { match: /tokens\/multi/, body: multi },
-    { match: /lite-api\.jup\.ag/, body: { outAmount: "1000000" } },
+    { match: /api\.jup\.ag/, body: { outAmount: "1000000" } },
   ], seen);
   const snap = await buildSnapshot(OWNER, { CG_API_KEY: "SECRET_TEST_KEY", CG_API_PLAN: "analyst" }, f);
   assert.equal(snap.balancesSource, "coingecko"); assert.equal(snap.plan, "analyst");
