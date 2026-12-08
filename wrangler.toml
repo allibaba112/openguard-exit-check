@@ -18,3 +18,5 @@ run_worker_first = true
 CG_API_PLAN = "analyst"
 # Ordered, comma-separated public Solana RPC URLs (no keys). The next one is tried on 403/429/5xx.
 RPC_URLS = "https://api.mainnet-beta.solana.com"
+# Jupiter's keyless quote API (0.5 requests/second). No key, no plan. lite-api.jup.ag is being retired.
+JUPITER_BASE = "https://api.jup.ag"

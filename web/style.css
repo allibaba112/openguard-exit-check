@@ -61,6 +61,18 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .totals dd.gap { font: 400 14px/1.4 var(--sans); color: var(--muted); margin-top: var(--s1); }
 .meta { font-size: 14px; color: var(--muted); margin: var(--s3) 0 var(--s4); }
 
+.jup { margin: var(--s4) 0 0; padding: var(--s4); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
+.jup h3 { margin: 0 0 var(--s3); font-size: 16px; font-weight: 600; }
+.jup-rows { margin: 0; display: grid; gap: var(--s2); }
+.jup-rows div { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s3); border-top: 1px solid var(--line); padding-top: var(--s2); }
+.jup-rows div:first-child { border-top: 0; padding-top: 0; }
+.jup-rows dt { color: var(--muted); font-size: 14px; font-weight: 400; }
+.jup-rows dd { margin: 0; font: 600 16px var(--mono); font-variant-numeric: tabular-nums; text-align: right; overflow-wrap: anywhere; }
+.jup-rows .gapcell dd { box-shadow: inset 0 -3px 0 var(--accent); }
+.jup-none, .jup-note { margin: var(--s2) 0 0; font-size: 14px; color: var(--muted); }
+.card .jline { grid-column: 1 / -1; font: 400 13px/1.4 var(--mono); overflow-wrap: anywhere; border-left: 3px solid var(--accent); padding-left: var(--s2); }
+.card .jline.off { color: var(--muted); border-left-color: var(--line); font-family: var(--sans); font-size: 14px; }
+
 .list { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s2); }
 .card { width: 100%; text-align: left; display: grid; grid-template-columns: 1fr auto; gap: var(--s1) var(--s3); padding: var(--s4); min-height: 48px;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }

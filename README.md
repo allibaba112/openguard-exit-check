@@ -18,6 +18,38 @@ On a phone, the address field wraps so a full 44-character Solana address stays 
 
 Screenshots are real screens of this build, showing the recorded sample (a public exchange hot wallet, recorded 6 Dec 2026 with the keyless API).
 
+## New: Jupiter quote check (added 8 Dec 2026)
+**What is new in this build:** the app no longer just uses a quote behind the scenes. For the 8 largest non-stable holdings it asks Jupiter what the whole balance would really fetch when sold into USDC, then puts that **next to our own model** so you can see whether the numbers are right.
+
+<p>
+<img src="docs/screens/jupiter-390-1-result.png" width="180" alt="Jupiter check panel: our model, Jupiter pays, gap">
+<img src="docs/screens/jupiter-390-2-holdings.png" width="180" alt="Per-holding line: Jupiter, model and gap">
+<img src="docs/screens/jupiter-390-3-detail-quote.png" width="180" alt="Detail sheet with Jupiter quote, price impact and route">
+<img src="docs/screens/jupiter-390-4-detail-noroute.png" width="180" alt="Detail sheet when Jupiter finds no route">
+</p>
+
+For each quoted holding you see:
+- **Jupiter pays**: USDC out for selling the full balance (`GET /swap/v1/quote`, `slippageBps=50`; read-only, no swap is ever built or signed).
+- **Jupiter's price impact** and the venues on its route.
+- **Our model**: the constant-product haircut `value / (deepest pool reserve / 2 + value)` and the exit value it implies, `value × (1 − haircut)`.
+- **Gap = Jupiter's USDC − our model's exit value** (positive: Jupiter pays more than the model said; negative: less), as dollars and as a share of the holding's value. The wallet-level "Jupiter check" panel adds these up over the holdings that were quoted.
+
+When Jupiter cannot give a number, the card says why and shows no figure:
+
+| Label | Meaning | What the app does |
+| --- | --- | --- |
+| no route | Jupiter found no route for the whole balance (the position may be too big for the pools it can reach, or the token may not trade) | exit cost stays the labelled estimate; the model is still shown |
+| rate limited | Jupiter returned HTTP 429, or the Worker paused itself to stay inside the free limit | estimate; no more quotes until Jupiter's reset time (at most 60 s) |
+| timed out | no answer within 4 s | estimate |
+| unavailable | server error, redirect or unusable answer | estimate |
+| not quoted | stablecoin or SOL (graded Clear), or outside the top 8 by value | nothing shown |
+
+**Grades still use the Jupiter quote when there is one**, and the estimate when there is not, exactly as before; the check only adds the comparison. Only holdings whose quote succeeded count towards the gap totals.
+
+**Jupiter's free tier.** We call the keyless Metis Swap API at `api.jup.ag` (base URL `JUPITER_BASE` in `wrangler.toml`). Per [Jupiter's rate-limit docs](https://developers.jup.ag/docs/portal/rate-limits.md), keyless is 0.5 requests/second (30 a minute), shared across everyone behind the same IP, and 429 responses carry `x-ratelimit-reset`. `lite-api.jup.ag` is being phased out, so we do not use it. One wallet check makes at most 8 quote calls; the Worker also caps itself at 24 quotes a minute per isolate and goes quiet after any 429. No key, plan or payment method is involved. Jupiter's [SDK & API licence](https://developers.jup.ag/docs/legal/sdk-api-license-agreement.md) asks integrators to label the API they use, so the app says "Jupiter Metis" wherever the quote appears. If traffic ever outgrows the free limit the check degrades to the labelled estimate rather than failing.
+
+**Reading Jupiter's price impact.** `priceImpactPct` is a fraction as a string (`"0.2025"` = 20.25%). It is Jupiter's own number against its mid price, so it is close to, but not the same as, `1 − quote ÷ CoinGecko value`; the app shows both.
+
 ## What it shows
 - **Paper value**: what the wallet shows at CoinGecko prices.
 - **Realistic exit**: value after the estimated cost of selling everything now.
@@ -43,6 +75,7 @@ All thresholds live in [`src/risk/thresholds.ts`](src/risk/thresholds.ts); the m
 - `value = balance × price_usd` (balances use BigInt: `raw / 10^decimals`)
 - `days to exit = value / (speed × 24h volume)`, shown as ">365 days" beyond a year
 - `exit cost = 1 − quote USDC / value` from a live Jupiter quote (top 8 non-stable holdings by value), clamped to [0, 1]
+- Jupiter check (shown beside it): `gap = quote USDC − value × (1 − model haircut)`, see "New: Jupiter quote check"
 - fallback when there is no quote: `value / (deepest pool reserve / 2 + value)`, always labelled "estimate" (concentrated-liquidity pools are usually deeper near the price, so this can overstate cost)
 - **Clear**: cost < 1% and ≤ 1 day · **Watch**: cost < 5% and ≤ 7 days · **Stuck**: otherwise · **No market**: no price, no pool or zero 24h volume (not counted)
 - USDC, USDT, PYUSD and SOL are graded Clear without a quote. Dust under $0.01 is collapsed into one line.
@@ -80,8 +113,9 @@ Cloudflare keeps previous Worker versions: `npx wrangler rollback` (or Workers �
 ## Security and privacy
 - Strict CSP (`default-src 'self'`, no inline script or style), HSTS, `nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy: no-referrer`, Permissions-Policy, COOP and CORP on every response.
 - All output rendered with `textContent`; no `innerHTML`.
+- Jupiter calls: GET only, no key, mint and amount validated first, 4 s timeout, redirects never followed, response parsed defensively and rendered as text.
 - Input validated server-side (address, speed); `GET` only; per-client rate limit (20 checks a minute, `429`).
-- No query log. The 60-second cache is keyed by a SHA-256 of the address, so no readable wallet history is kept (POPIA). Third parties: the Solana RPC provider, CoinGecko and Jupiter.
+- No query log. The 60-second cache is keyed by a SHA-256 of the address, so no readable wallet history is kept (POPIA). Third parties: the Solana RPC provider, CoinGecko and Jupiter (which sees the token mint and amount being quoted, never the wallet address).
 - `npm audit` in CI, Dependabot on.
 
 ## Built from 1 Dec
@@ -92,4 +126,4 @@ Everything in this repo was built during the hackathon; first commit 6 Dec 2026.
 **Shared scaffolding with other OpenGuard projects** (re-typed small generic helpers, in `src/lib/`): the security-headers function, the JSON response helper, fetch with timeout and the in-isolate rate limiter. The CoinGecko plan switch (Analyst / Demo / keyless) follows the same pattern as Pre-Swap Check.
 
 ## Attribution
-On-chain market data provided by [GeckoTerminal](https://www.geckoterminal.com) · Powered by [CoinGecko API](https://www.coingecko.com/en/api). Quotes by [Jupiter](https://jup.ag). MIT licence.
+On-chain market data provided by [GeckoTerminal](https://www.geckoterminal.com) · Powered by [CoinGecko API](https://www.coingecko.com/en/api). Quotes by [Jupiter](https://jup.ag) (Metis Swap API, keyless). MIT licence.
